@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/namit-tiwari-56b675380"><img src="https://img.shields.io/badge/linkedin-say%20hi-fff4e6?style=for-the-badge&labelColor=111111&logo=linkedin&logoColor=fff4e6" alt="LinkedIn"></a>
 </p>
 
-<img src="assets/intro-2.svg" width="100%" alt="Hi, I'm Namit. I live in New Delhi, India. I learn by building small things for the web and putting them online..">
+<img src="assets/intro-2.svg" width="100%" alt="Hi, I'm Namit. I live in New Delhi, India. I learn by building small things for the web and putting them online.">
 
 <br><br>
 
